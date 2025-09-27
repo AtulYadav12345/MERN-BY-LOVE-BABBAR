@@ -10,7 +10,7 @@
     <!-- comment shortcut key is ctrl + /  -->
     <!-- HTML is not case sensitive -->
     <!-- HTML element have two types 
-         1.Block element which divide any web page ex- paragraph, heading, list  
+         1.Block element which divide any web page in block ex- paragraph, heading, list  
          2.Inline element which creat differentiations in any line ex- anchor tag(links) -->
     <!-- HTML is not an programming language it is a markup language who use annotations and tags  -->
     <!-- HTML is the description of any webpage content -->
@@ -46,14 +46,18 @@
         <li>Gud</li>
         <li>Tofu</li>
     </ul>
+
+    <!-- Image -->
     <img src="Tofu-lelo.jpg" width="500" height="500" alt="Tofu_picture">
     <img src="beautiful-japan.avif" width="500" height="500" alt="Beautiful-japan">
     <img src="beautiful-japan2.avif" width="500" height="500" alt="Beautiful japan"> <!--
     In this alt used for the condition when perhaps image not shown on the webpage 
-    then instead of that this word which we added in alt are going to show-->
+    then instead of that image this word which we added in alt are going to show-->
     <!-- src , width , height all are attributes of img (image) tag -->
     <!-- Image tag is inline tag -->
      
+
+    <!-- Link with styel -->
     <style> 
         #Japan{
             color: red;
@@ -70,11 +74,175 @@
     <div id="A2">Japan have best culture best rules and regulations best living
         standard etc.
     </div>
+
+    <!-- Links -->
     <a href="https://unsplash.com/photos/fuji-mountain-and-cherry-blossoms-in-spring-japan-DKgg4FtXAHw">Japan is very beautiful</a>
     <br>
     <a href="https://unsplash.com/s/photos/japan"> Japan Beautiful images</a>
     <br></br> <!--If we use regularly two or more br tag it add more line gape between lines-->
-    <p>Hello</p>
+    <p>Hello is initial word which important <br> before any conversation</p> 
+    <!--This is nesting when a tag use in between a different tag-->
+    <a href="https://learn.codehelp.in/s/courses/6369142ae4b01a0643c56f13/take" target="_blank">codehelp</a>
+    <!-- anchor tage ka atribut "target_blank" ki vjh se jb bhi hm link pe click krenge to new page alg 
+     tab me khulega -->
+
+     <!-- Horizontal line -->
+     <hr color="red"> 
+
+     <!-- Poem related tag -->
+     <pre>
+        Yaar tera 
+        super standar
+        desi klakar
+     </pre>
+     <pre>
+        Ideas are seeds planted in the soil of imagination.
+Dreams are the sunlight that nurtures those fragile beginnings.
+Effort is the water that helps them grow stronger every day.
+Challenges are the winds that test their roots and resilience.
+Success is the flower that blossoms, shining with true beauty.
+     </pre>
+
+     <!-- Inline Css -->
+     <p style="color: coral;">I need to go Japan </p>
+     <p style="background-color: aqua;">One day definetely i am going to japan</p>
+     <p style="font-size: 50px;">One day definetely i am going to japan</p>
+     <!-- in this font-size attribute add px after number is mendatory -->
+     <p style="font-family: cursive ; ">One day definetely i am going to japan</p> 
+     <p style="text-align: center;">One day definetely i am going to japan</p>
+     <p>The <!--this is inline comment--> Japan </p>
+
+     <!-- Formating = Bold, italic, sup, sub, small, deleted, mark -->
+     <b>This is a paragraph</b> <br>
+     <i>Japan is great</i> <br>
+     <small>Japan is great</small> <br>
+     <del>Japan is great</del> <br>
+     <strike>Japan is great</strike>
+     <p>Japan is<mark>great</mark></p>
+     <p>x<sup>2</sup> + y<sup>2</sup> = z<sup>3</sup></sup></p>
+     <p>a<sub>1</sub> + a<sub>2</sub> = b<sub>3</sub></p>
+     <u>Japan is great</u>
+
+
+    <!-- List -->
+     <ul>
+        <li>Shahi paneer</li>
+        <li>Kdai paneer</li>
+        <li>Paneer do pyaaj</li>
+        <ol>
+            <li>Mlai mkhni</li>
+            <li>Dal chawl</li>
+        </ol>
+        <li>
+            <ol>
+            <li>Mlai mkhni</li>
+            <li>Dal chawl</li>
+            <ul>
+                <li>Milk</li>
+            </ul>
+        </ol>
+        </li>
+        <li></li>
+     </ul>
+
+
+
+     <!-- To add border in Table -->
+     <style>
+        table,tr,td,th{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+     </style>
+
+     <!-- Table -->
+     <!-- <table border="10px"> -->
+    <table>
+        <thead>
+        <tr>
+            <th>Month</th>
+            <th>Savings</th> <!--th tag use for heading in table-->
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>January</td>
+            <td>500</td>
+        </tr>
+        <tr>
+            <td>February</td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td>March</td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td>April</td>
+            <td>700</td>
+        </tr>
+        </tbody>
+       <tfoot>
+         <tr>
+            <td>Total</td>
+            <td>2100</td>
+        </tr>
+       </tfoot>
+     </table> 
+     <br>
+
+
+     <!-- Form -->
+
+     <label for="Atul">Input text</label>
+     <input type="text" name="Atul">
+     <br>
+     <label for="Password1">Password</label>
+     <input type="text" name="Password1">
+     <br>
+     <input type="radio">
+     <input type="checkbox">
+
+
+     <!-- Form with Table -->
+      <table>
+        <h1>Welcome to codehelp</h1>
+        <tr>
+            <td>
+                <label for="Username1">Username</label>
+            </td>
+            <td>
+                <input type="text" name="Username1">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="Password2">Password</label>
+            </td>
+            <td>
+                <input type="text" name="Password2">
+            </td>
+        </tr>
+      </table>
+      <button>Submit</button>
+      <br>
+      <br>
+
+      <form action="https://learn.codehelp.in/s/courses/6369142ae4b01a0643c56f13/take">
+        <h1>Welcome to Thor love and Thunder</h1>
+         <label for="Username">Username:</label>
+         <input type="text" name="Username">
+         <br>
+         <label for="Password">Password:</label>
+         <input type="password" name="Password">
+         <br>
+         <input type="submit" value="input">
+      </form>
+
+
+
+
+      
 
 </body>
 </html>
