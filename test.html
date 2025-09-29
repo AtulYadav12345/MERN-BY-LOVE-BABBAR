@@ -50,8 +50,8 @@
     <!-- Image -->
     <img src="Tofu-lelo.jpg" width="500" height="500" alt="Tofu_picture">
     <img src="beautiful-japan.avif" width="500" height="500" alt="Beautiful-japan">
-    <img src="beautiful-japan2.avif" width="500" height="500" alt="Beautiful japan"> <!--
-    In this alt used for the condition when perhaps image not shown on the webpage 
+    <img src="beautiful-japan2.avif" width="500" height="500" alt="Beautiful japan"> 
+    <!--In this alt used for the condition when perhaps image not shown on the webpage 
     then instead of that image this word which we added in alt are going to show-->
     <!-- src , width , height all are attributes of img (image) tag -->
     <!-- Image tag is inline tag -->
@@ -85,6 +85,8 @@
     <a href="https://learn.codehelp.in/s/courses/6369142ae4b01a0643c56f13/take" target="_blank">codehelp</a>
     <!-- anchor tage ka atribut "target_blank" ki vjh se jb bhi hm link pe click krenge to new page alg 
      tab me khulega -->
+    <a href="https://share.google/8xHxEgs02rYBGBj8C" target="_blank"><img src="Google.png"></a> 
+    <!-- Ab yha pr hm isse image ma link lga skte hai aur uspe click krke link wale website pe pahuch jaye -->
 
      <!-- Horizontal line -->
      <hr color="red"> 
@@ -92,7 +94,7 @@
      <!-- Poem related tag -->
      <pre>
         Yaar tera 
-        super standar
+        super star
         desi klakar
      </pre>
      <pre>
@@ -153,7 +155,7 @@ Success is the flower that blossoms, shining with true beauty.
             border: 1px solid black;
             border-collapse: collapse;
         }
-     </style>
+     </style> 
 
      <!-- Table -->
      <!-- <table border="10px"> -->
@@ -228,7 +230,7 @@ Success is the flower that blossoms, shining with true beauty.
       <br>
       <br>
 
-      <form action="https://learn.codehelp.in/s/courses/6369142ae4b01a0643c56f13/take">
+      <form action="https://learn.codehelp.in/s/courses/6369142ae4b01a0643c56f13/take" target="_blank">
         <h1>Welcome to Thor love and Thunder</h1>
          <label for="Username">Username:</label>
          <input type="text" name="Username">
@@ -238,6 +240,94 @@ Success is the flower that blossoms, shining with true beauty.
          <br>
          <input type="submit" value="input">
       </form>
+
+
+      <style>
+        #qq tr,td,th{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+      </style>
+
+      <table id="qq">
+        <tr>
+            <th colspan="2">Month </th>
+            <th>Amount</th>
+        </tr>
+        <tr>
+            <th>Jan</th>
+            <td>1,000</td>
+        </tr>
+        <tr>
+            <th>Feb</th>
+            <td>2,000</td>
+        </tr>
+        <tr>
+            <th>March</th>
+            <td>3,000</td>
+        </tr>
+        <tr> 
+            <th>April</th>
+            <td>4,000</td>
+        </tr>
+        <tr>
+            <th>Total</th>
+            <td>10,000</td>
+        </tr>
+      </table>
+
+
+
+      <!-- Colspane in Table -->
+       <style>
+        #num,tr,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+        }
+       </style>
+       <table id="num">
+        <tr>
+            <td colspan="2">Number1</td>
+            
+        </tr>
+        <tr>
+            <td>Number2</td>
+            <td>Alphabet2</td>
+        </tr>
+        <tr>
+            <td >Number3</td>
+            <td>Alphabet3</td>
+        </tr>
+       </table>
+
+       <!-- Rowspan in Table -->
+         <style>
+        #num2,tr,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+        }
+       </style>
+       <table id="num2">
+        <tr>
+            <td>Number1</td>
+            <td>Alphabet1</td>            
+        </tr>
+        <tr>
+            <!-- tr*2>td*2 -->
+            <td rowspan="4">Number2</td>
+            <td>Alphabet2</td>
+        </tr>
+        <tr>
+            <td>Number3</td>
+            <td>Alphabet3</td>
+        </tr>
+        <tr>
+            <td >Number4</td>
+            <td>Alphabet4</td>
+        </tr>
+       </table>
 
 
 
